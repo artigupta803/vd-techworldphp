@@ -7,7 +7,7 @@
 
 
   <section id="contact">
-    <div class="contact-banner dark" style="background-image:url('public/images/terms_conditions.jpg');">
+    <div class="contact-banner dark" style="background-image:url('assets/images/terms_conditions.jpg');">
       <div class="container">
         <div class="main-heading wow fadeInDown" data-wow-duration="1s">
           <h1>Terms and Conditions</h1>

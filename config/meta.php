@@ -2,6 +2,14 @@
 $website_url = "http://localhost/vdtechworld"; // अपनी वेबसाइट का लोकल URL
 $url = $_SERVER['REQUEST_URI']; // Current Page URL
 
+
+$website_name = "VDTechWorld";
+$website_url = "http://localhost/vdtechworld";
+$contact_email = "support@vdtechworld.com";
+$contact_phone = "+91 123456789";
+$website_address="New Delhi, India";
+
+
 // Define Meta Tags Dynamically
 switch ($url) {
     case '/vdtechworld/index.php':

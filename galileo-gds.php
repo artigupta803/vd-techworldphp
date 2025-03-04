@@ -5,11 +5,11 @@
 
 
   <section id="development">
-    <div class="development-banner" style="background-image:url('public/images/contact/banner-23.png');">
+    <div class="development-banner" style="background-image:url('assets/images/contact/banner-23.png');">
       <div class="container">
         <div class="main-heading wow fadeInDown " data-wow-duration="1s">
-          <h3>Galileo Reservation System</h3>
-          <h4>Galileo Reservation System is a reservation software that consolidates various travel services at a single place. </h4>
+          <h3  class="text-center text-white ">Galileo Reservation System</h3>
+          <h4 class="text-white">Galileo Reservation System is a reservation software that consolidates various travel services at a single place. </h4>
         </div>
       </div>
     </div>
@@ -63,20 +63,20 @@
             <div class="row">
               <h3 class="heading-hotel-crs-new">Expand your business through Online Reservation System</h3>
                 <ul>
-                  <li><spn class="icons-hotel-crs"><img src="public/images/my-icons-collection/25.png" alt="icons"></span>
+                  <li><spn class="icons-hotel-crs"><img src="assets/images/my-icons-collection/25.png" alt="icons"></span>
                     <p class="icons-text">Global Reach</p></li>
                   <li>
-                    <spn class="icons-hotel-crs"><img src="public/images/my-icons-collection/22.png" alt="icons"></span>
+                    <spn class="icons-hotel-crs"><img src="assets/images/my-icons-collection/22.png" alt="icons"></span>
                       <p class="icons-text">Full Coverage</p></li>
                   <li>
-                    <spn class="icons-hotel-crs"><img src="public/images/my-icons-collection/20.png" alt="icons"></span>
+                    <spn class="icons-hotel-crs"><img src="assets/images/my-icons-collection/20.png" alt="icons"></span>
                       <p class="icons-text">Easy Connection</p></li>
                   <li>
-                    <spn class="icons-hotel-crs"><img src="public/images/my-icons-collection/24.png" alt="icons"></span>
+                    <spn class="icons-hotel-crs"><img src="assets/images/my-icons-collection/24.png" alt="icons"></span>
                       <p class="icons-text">Corporate Bookings</p>
                   </li>
                   <li>
-                    <spn class="icons-hotel-crs"><img src="public/images/my-icons-collection/23.png" alt="icons"></span>
+                    <spn class="icons-hotel-crs"><img src="assets/images/my-icons-collection/23.png" alt="icons"></span>
                       <p class="icons-text">Mobile-Friendly</p>
                   </li>
 

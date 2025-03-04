@@ -14,7 +14,7 @@
         <div class="main-heading wow fadeInDown" data-wow-duration="1s">
           <h2 class="text-center text-white">Contact US</h2>
           <p>
-            VDtechworld delivers digital transformation and technology services from ideation to execution, enabling our clients to outperform the competition
+            <?= $website_name  ?> delivers digital transformation and technology services from ideation to execution, enabling our clients to outperform the competition
           </p>
         </div>
       </div>
@@ -29,11 +29,11 @@
             <h4><strong style="color: navy;">OUR</strong> INFORMATION</h4>
             <p>We provide knowledge with the personal touch of the students. We're here for you forever.</p> 
 			<!-- <br> -->
-            <p> <i class="fa-solid fa-location-dot"> </i><strong >ADDRESS</strong><br>Near Petrol Pump Mainpuri Chauraha Shikohabad Firozabad</p> 
+            <p> <i class="fa-solid fa-location-dot"> </i><strong >ADDRESS</strong><br><?= $website_address?></p> 
 			<!-- <br> -->
-            <p> <i class="fa-solid fa-envelope"></i> <strong>EMAIL</strong><br>info@asthanimation@gmail.com</p> 
+            <p> <i class="fa-solid fa-envelope"></i> <strong>EMAIL</strong><br> <?= $contact_email?></p> 
 			<!-- <br> -->
-            <p> <i class="fa-solid fa-phone"></i> <strong>PHONE</strong><br>+91 8439718474<br>+91 7417218474</p>
+            <p> <i class="fa-solid fa-phone"></i> <strong>PHONE</strong><br><?=  $contact_phone ?><br><?= $contact_phone ?></p>
         </div>
 
         <div class="col-md-6">
@@ -64,40 +64,40 @@
         <div class="row">
           <div class="col-lg-3 col-md-3 col-sm-6">
             <div class="company-address">
-              <h4>United States</h4>
+              <h4><?= $website_address?></h4>
               			  <div class="address-content">
                 <i class="fa fa-phone"></i>
-                  +1 631 460 7811
+                <?=  $contact_phone ?>
                 <div class="clearfix"></div>
               </div>
               <p class="email">
-                <span>Email: </span><a href="mailto:support@vdtechworld.com?" target="_top">support@vdtechworld.com
+                <span>Email: </span><a href="mailto:support@<?= $website_name  ?>.com?" target="_top"><?=  $contact_email ?>
               </p>
             </div>
           </div>
           <div class="col-lg-3 col-md-3 col-sm-6">
             <div class="company-address">
-              <h4>India</h4>
+              <h4><?= $website_address?></h4>
               <div class="address-content">
-                <i class="fa fa-map-marker"></i> Dwarka Sector-23, New Delhi, 110077. 
+                <i class="fa fa-map-marker"></i> <?= $website_address?>
                 <div class="clearfix"></div>
               </div>
               <div class="address-content">
-                <i class="fa fa-phone"></i> +91 000 000 0000
+                <i class="fa fa-phone"></i> <?= $contact_phone?>
                 <div class="clearfix"></div>
               </div>
               <p class="email">
-                <span>Email: </span><a href="mailto:support@vdtechworld.com" target="_top">support@vdtechworld.com</a>
+                <span>Email: </span><a href="mailto:support@<?= $website_name  ?>.com" target="_top"><?= $contact_email?></a>
               </p>
             </div>
           </div>
 		  <!--  -->
 		  <div class="col-lg-3 col-md-3 col-sm-6">
             <div class="company-address">
-              <h4>United Kingdom</h4>
+              <h4><?= $website_address?></h4>
              
               <p class="email">
-                <span>Email: </span><a href="mailto:support@vdtechworld.com" target="_top">support@vdtechworld.com</a>
+                <span>Email: </span><a href="mailto:support@<?= $website_name  ?>.com" target="_top"><?= $contact_email?></a>
               </p>
             </div>
           </div>
@@ -106,10 +106,10 @@
 
 		  <div class="col-lg-3 col-md-3 col-sm-6">
             <div class="company-address">
-              <h4>United Arab </h4>
+              <h4><?= $website_address?> </h4>
              
               <p class="email">
-                <span>Email: </span><a href="mailto:support@vdtechworld.com" target="_top">support@vdtechworld.com</a>
+                <span>Email: </span><a href="mailto:support@<?= $website_name  ?>.com" target="_top"><?= $contact_phone?></a>
               </p>
             </div>
           </div>

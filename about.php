@@ -19,7 +19,7 @@
             <div class="main-heading  wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">
               <h2 class="text-white text-center ">About Us</h2>
               <p>
-              VD Tech World offers next-generation travel technology solutions that can assist travel
+              <?= $website_name  ?>  offers next-generation travel technology solutions that can assist travel
 companies in generating more revenue from travel booking. Travel Agents can also be
 our partners by taking advantage of one of the many innovative travel technologies that
 we provide.
@@ -110,7 +110,7 @@ business success.</p>
                 <p>
                   Activities in the reach of your hand
                 </p>
-                <h2>VDtechworld is a travel technology</h2>
+                <h2><?= $website_name  ?> is a travel technology</h2>
               </div>
             </div>
           </div>
@@ -139,7 +139,7 @@ with travel brokers.
                     <p>
                       VdTech world in The Reach of Your Hand
                     </p>
-                    <h3 class="text-white">VDtechworld is the #1 Travel Technology Company Globally </h3>
+                    <h3 class="text-white"><?= $website_name  ?> is the #1 Travel Technology Company Globally </h3>
                   </div>
                 </div>
               </div>
@@ -183,7 +183,7 @@ of travel companies worldwide to have access to and afford technology.
               <div class="sec1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.0s">
                 <h4>WHAT WE DO</h4>
                 <p>
-                  VDtechworld is a travel technology company and Travel Inventory wholesaler. We powersmany  leading online travel agencies around the globe. We do the design and development of your Online Travel Portal from scratch and you can go LIVEin weeks. TraveloProis one of the largest travel technology provider and travel inventory wholesaler–worldwide, serving online travel agencies over many years. Our highly trained team is committed to provide seamless service to all our customers. Dealing exclusively with travel agents, we efficiently serve the travel community from our COE [ Center of Excellence] center.
+                  <?= $website_name  ?> is a travel technology company and Travel Inventory wholesaler. We powersmany  leading online travel agencies around the globe. We do the design and development of your Online Travel Portal from scratch and you can go LIVEin weeks. TraveloProis one of the largest travel technology provider and travel inventory wholesaler–worldwide, serving online travel agencies over many years. Our highly trained team is committed to provide seamless service to all our customers. Dealing exclusively with travel agents, we efficiently serve the travel community from our COE [ Center of Excellence] center.
                 </p>
               </div>
             </div>
@@ -191,7 +191,7 @@ of travel companies worldwide to have access to and afford technology.
               <div class="sec1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.0s">
                 <h4>WHAT WE BELIEVE</h4>
                 <p>
-                  VDtechworld provides  competitive advantage through its customer- focused advanced technology solutions that optimizes travel agent’s needs. TraveloPromakes technology accessible and affordable to the largest number of travel agencies around the globe, by delivering innovative, popular travelbooking  systems that is easy to use.
+                  <?= $website_name  ?> provides  competitive advantage through its customer- focused advanced technology solutions that optimizes travel agent’s needs. TraveloPromakes technology accessible and affordable to the largest number of travel agencies around the globe, by delivering innovative, popular travelbooking  systems that is easy to use.
                 </p>
               </div>
             </div>

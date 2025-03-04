@@ -9,7 +9,7 @@
     <div class="feature-banner" style="background-image:url('assets/images/features/features.png');">
       <div class="container">
         <div class="main-heading wow fadeInDown" data-wow-duration="1s">
-          <h5>Discover the power</h5>
+          <h2 class="text-center text-white">Discover the power</h2>
           <p>
             Intuitive, personalized customer experiences focused on convenience and digital interaction channels for online travel booking.
           </p>

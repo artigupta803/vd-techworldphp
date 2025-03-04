@@ -8,30 +8,30 @@
     <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
       <ol class="carousel-indicators">
         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
-        <li data-target="#carousel-example-generic" data-slide-to="1"></li>
+        <li data-target="#carousec:\Users\IT\Downloads\www.travelopro.com\www.travelopro.com\public\images\my-icons-collection\25.pngl-example-generic" data-slide-to="1"></li>
         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
         <li data-target="#carousel-example-generic" data-slide-to="3"></li>
       </ol>
       <div class="carousel-inner" role="listbox">
         
         <div class="item active">
-          <img src="assets/images/travelpro.jpg" alt="VDtechworld, Leading Travel Technology provider">
+          <img src="assets/images/travelpro.jpg" alt="<?= $website_name  ?>, Leading Travel Technology provider">
           <div class="carousel-caption center-mid">
-            <h3 data-animation="animated slideInLeft">VDtechworld Powers the Technology of Travel Websites</h3>
+            <h3 data-animation="animated slideInLeft"><?= $website_name  ?> Powers the Technology of Travel Websites</h3>
             <p data-animation="animated slideInRight">Innovate with our Solution for your Online Travel Agency</p>
             
           </div>          
         </div>
         <div class="item">
-          <img src="assets/images/take-your-online-travel-business-to-the-next-leavel.jpg" alt="VDtechworld, Leading Travel Technology provider">
+          <img src="assets/images/take-your-online-travel-business-to-the-next-leavel.jpg" alt="<?= $website_name  ?>, Leading Travel Technology provider">
           <div class="carousel-caption center-mid">
             <h3 data-animation="animated slideInLeft">Take your online travel business<br /> TO THE NEXT LEVEL</h3>
-            <p data-animation="animated slideInRight">Join VDtechworld's travel technology platform to build your Travel Portal.</p>
+            <p data-animation="animated slideInRight">Join <?= $website_name  ?>'s travel technology platform to build your Travel Portal.</p>
            
           </div>          
         </div>
         <div class="item">
-          <img src="assets/images/travel-website-solution.1.jpg" alt="VDtechworld, Leading Travel Technology provider">
+          <img src="assets/images/travel-website-solution.1.jpg" alt="<?= $website_name  ?>, Leading Travel Technology provider">
           <div class="carousel-caption center-mid">
             <h3 data-animation="animated slideInLeft"># 1 Travel Website Solution</h3>
             <p data-animation="animated slideInRight">Powering Global Online Travel Agents</p>
@@ -39,7 +39,7 @@
           </div>
         </div>
         <div class="item">
-          <img src="assets/images/technology-for-online-travel-agencies.jpg" alt="VDtechworld, Leading Travel Technology provider">
+          <img src="assets/images/technology-for-online-travel-agencies.jpg" alt="<?= $website_name  ?>, Leading Travel Technology provider">
           <div class="carousel-caption left-top">
             <h3 data-animation="animated slideInDown">Technology For Online Travel Agencies</h3>                        
           </div>
@@ -412,7 +412,7 @@
       <div class="header">
         <h2 class="main">More profit for you, More savings for your customers</h2>
         <p class="sub">
-          VDtechworld delivers the best priced global travel content while reducing the overall search and book time, helping drive new sales to your company, better profits, and satisfied customers. </p>
+          <?= $website_name  ?> delivers the best priced global travel content while reducing the overall search and book time, helping drive new sales to your company, better profits, and satisfied customers. </p>
       </div>
     </div>
   </div> 

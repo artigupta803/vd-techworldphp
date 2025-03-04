@@ -5,11 +5,11 @@
 
   </div>
   <section id="development" >
-    <div class="development-banner" style="background-image:url('public/images/banner-43.jpg');">
+    <div class="development-banner" style="background-image:url('assets/images/banner-43.jpg');">
       <div class="container" >
         <div class="main-heading wow fadeInDown " data-wow-duration="1s">
-          <h3>Amadeus Reservation System</h3>
-          <h4>Travelorpo can seamlessly integrate into the Amadeus Travel Booking System, and expand your travel deals to empower your business to succeed.</h4>
+          <h2 class="text-center text-white">Amadeus Reservation System</h2>
+          <h4 class="text-white">Vdtech World can seamlessly integrate into the Amadeus Travel Booking System, and expand your travel deals to empower your business to succeed.</h4>
         </div>
       </div>
     </div>
@@ -65,7 +65,7 @@
         <div class="sabre-full ">
           <div class="row">
             <div class="col-md-6">
-              <div class="saber-foorter-img new-ht" style="background-image:url('public/images/bussiness-42.jpg');">
+              <div class="saber-foorter-img new-ht" style="background-image:url('assets/images/bussiness-42.jpg');">
               </div>
             </div>
             <div class="col-md-6">
