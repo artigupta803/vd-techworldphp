@@ -1,0 +1,1044 @@
+@font-face{
+    font-family:source_sans_problack;
+    src:url(../fonts/source_sans_pro/sourcesanspro-black-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-black-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_problack_italic;
+    src:url(../fonts/source_sans_pro/sourcesanspro-blackitalic-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-blackitalic-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_probold;
+    src:url(../fonts/source_sans_pro/sourcesanspro-bold-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-bold-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_probold_italic;
+    src:url(../fonts/source_sans_pro/sourcesanspro-bolditalic-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-bolditalic-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_proextralight;
+    src:url(../fonts/source_sans_pro/sourcesanspro-extralight-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-extralight-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_proXLtIt;
+    src:url(../fonts/source_sans_pro/sourcesanspro-extralightitalic-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-extralightitalic-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_proitalic;
+    src:url(../fonts/source_sans_pro/sourcesanspro-italic-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-italic-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_prolight;
+    src:url(../fonts/source_sans_pro/sourcesanspro-light-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-light-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_prolight_italic;
+    src:url(../fonts/source_sans_pro/sourcesanspro-lightitalic-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-lightitalic-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_proregular;
+    src:url(../fonts/source_sans_pro/sourcesanspro-regular-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-regular-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_prosemibold;
+    src:url(../fonts/source_sans_pro/sourcesanspro-semibold-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-semibold-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:source_sans_proSBdIt;
+    src:url(../fonts/source_sans_pro/sourcesanspro-semibolditalic-webfont.html) format("woff2"),url(../fonts/source_sans_pro/sourcesanspro-semibolditalic-webfont-2.html) format("woff");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+body{
+    margin:0;
+    padding:0;
+    font-family:source_sans_proregular,sans-serif
+}
+body p{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif
+}
+#development .development-banner{
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    padding:120px 0;
+    position:relative;
+    min-height:500px
+}
+#development .development-banner .main-head{
+    max-width:730px;
+    margin:0 auto;
+    text-shadow:0 1px 2px rgba(0,0,0,.6);
+    position:relative;
+    top:0;
+    z-index:999
+}
+#development .development-banner .main-head .new_banner h1{
+    font-size:33px!important;
+    margin-top:9%!important;
+    text-align:center;
+    color:#fff;
+    font-weight:700
+}
+#development .development-banner .main-head .new_banner h4{
+    font-size:24px!important;
+    font-weight:600;
+    margin-top:14px;
+    text-align:center;
+    color:#fff
+}
+.trust_development{
+    padding:2em 0;
+    background-color:#fff
+}
+.trust_development .main-head h3.new_trust{
+    text-align:center;
+    font-size:30px;
+    color:#333
+}
+.trust_development .main-head p{
+    text-align:center;
+    font-size:20px;
+    color:#333;
+    padding-top:10px
+}
+.trust_development .customer-logos{
+    margin:25px 0
+}
+.slick-slide{
+    margin:0 20px
+}
+.slick-slider{
+    position:relative;
+    display:block;
+    box-sizing:border-box;
+    -webkit-user-select:none;
+    -moz-user-select:none;
+    -ms-user-select:none;
+    user-select:none;
+    -webkit-touch-callout:none;
+    -khtml-user-select:none;
+    -ms-touch-action:pan-y;
+    touch-action:pan-y;
+    -webkit-tap-highlight-color:transparent
+}
+.slick-list{
+    position:relative;
+    display:block;
+    overflow:hidden;
+    margin:0;
+    padding:0
+}
+.slick-list:focus{
+    outline:0
+}
+.slick-list.dragging{
+    cursor:pointer;
+    cursor:hand
+}
+.slick-slider .slick-list,.slick-slider .slick-track{
+    -webkit-transform:translate3d(0,0,0);
+    -moz-transform:translate3d(0,0,0);
+    -ms-transform:translate3d(0,0,0);
+    -o-transform:translate3d(0,0,0);
+    transform:translate3d(0,0,0)
+}
+.slick-track{
+    position:relative;
+    top:0;
+    left:0;
+    display:block
+}
+.slick-track:after,.slick-track:before{
+    display:table;
+    content:''
+}
+.slick-track:after{
+    clear:both
+}
+.slick-loading .slick-track{
+    visibility:hidden
+}
+.slick-slide{
+    display:none;
+    float:left;
+    height:100%;
+    min-height:1px
+}
+[dir=rtl] .slick-slide{
+    float:right
+}
+.slick-slide img{
+    display:block
+}
+.slick-slide.slick-loading img{
+    display:none
+}
+.slick-slide.dragging img{
+    pointer-events:none
+}
+.slick-initialized .slick-slide{
+    display:block
+}
+.slick-loading .slick-slide{
+    visibility:hidden
+}
+.slick-vertical .slick-slide{
+    display:block;
+    height:auto;
+    border:1px solid transparent
+}
+.slick-arrow.slick-hidden{
+    display:none
+}
+.carousel-item{
+    min-height:420px;
+    background:no-repeat center center scroll;
+    -webkit-background-size:cover;
+    -moz-background-size:cover;
+    -o-background-size:cover;
+    background-size:cover
+}
+.carousel-caption{
+    color:#fff;
+    font-size:22px!important;
+    text-shadow:1px 1px 1px #666;
+    padding:0;
+    line-height:30px;
+    font-family:source_sans_prosemibold
+}
+.carousel-caption span{
+    font-size:30px;
+    color:#fff
+}
+.carousel-caption h2.head{
+    font-size:45px;
+    color:#fff;
+    text-align:center;
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    text-shadow:none;
+    font-weight:600
+}
+.carousel-caption p{
+    color:#fff;
+    font-size:22px!important;
+    text-shadow:1px 1px 1px #666;
+    padding:0;
+    line-height:30px;
+    font-weight:500
+}
+.carousel-caption h4.sub-txt{
+    margin:15px 0;
+    font-size:23px;
+    line-height:1.5;
+    font-weight:600;
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif
+}
+.content_wrapper{
+    left:0;
+    right:0;
+    text-align:center;
+    position:relative
+}
+.portal_content{
+    padding:2em 0;
+    background-color:#fff
+}
+.portal_content h2{
+    text-align:center;
+    font-size:30px;
+    color:#333;
+    padding:10px 0 5px;
+    margin-top:0
+}
+.portal_content p{
+    text-align:left
+}
+.portal_content .scroll_para p img{
+    width:100%!important;
+    height:430px!important;
+    object-fit:cover
+}
+.portal_content p span a{
+    text-decoration:none
+}
+.scrollbar::-webkit-scrollbar{
+    background-color:#fff;
+    width:16px
+}
+.scrollbar::-webkit-scrollbar-track{
+    background-color:#f8f8f8
+}
+.scrollbar::-webkit-scrollbar-track:hover{
+    background-color:#f4f4f4
+}
+.scrollbar::-webkit-scrollbar-thumb{
+    background-color:#babac0;
+    border-radius:16px;
+    border:5px solid #f8f8f8
+}
+.scrollbar::-webkit-scrollbar-thumb:hover{
+    background-color:#a0a0a5;
+    border:4px solid #f4f4f4
+}
+.scrollbar::-webkit-scrollbar-button{
+    display:none
+}
+.scrollbar{
+    max-height:100vh;
+    width:100%;
+    min-width:150px;
+    background:#f9f9f9;
+    margin-top:20px;
+    overflow-y:scroll
+}
+.overflow{
+    width:100%;
+    font-size:16px;
+    text-align:left
+}
+.main_industry{
+    background-color:#fff
+}
+.main_industry .main_head{
+    padding:50px 0
+}
+.main_industry .main_head .ico{
+    background:#88b3ff;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    float:left;
+    margin-right:15px
+}
+.main_industry .main_head .ico img{
+    width:35px;
+    position:relative;
+    left:12px;
+    top:12px
+}
+.main_industry .main_head .icon{
+    background:#6fdeb5;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    float:left;
+    margin-right:15px
+}
+.main_industry .main_head .icon img{
+    width:35px;
+    position:relative;
+    left:12px;
+    top:12px
+}
+.main_industry .main_head h3{
+    font-weight:600;
+    margin:0 auto;
+    color:#333;
+    padding:0 0 20px;
+    font-size:25px;
+    text-align:left
+}
+.main_industry .main_head h4{
+    text-align:center;
+    margin:0 auto;
+    color:#333;
+    padding:20px 0;
+    font-size:24px;
+    text-align:left
+}
+.main_industry .main_head p{
+    font-size:16px;
+    color:#666;
+    padding:0;
+    line-height:33x;
+    text-align:left
+}
+.main_industry .arrow_dl img{
+    max-width:100%;
+    max-height:200px;
+    margin:auto;
+    display:block
+}
+.main_industry .right_bg img{
+    width:450px;
+    float:right;
+    padding:40px 0
+}
+.main_industry .left_bg img{
+    width:450px;
+    float:left;
+    padding:10px 0
+}
+.main_industry .right_lef_bg img{
+    width:100%;
+    float:left;
+    padding:40px 0
+}
+.boxes{
+    background:#fff;
+    background-attachment:scroll;
+    background-position:top center;
+    background-repeat:repeat-x
+}
+.development_feature{
+    padding:4rem 0;
+    background-color:#f9f9f9
+}
+.development_feature .main_box span.head_bg{
+    background:#14699e;
+    padding:15px;
+    color:#fff;
+    border-radius:5px 5px 0 0
+}
+.development_feature .main_box .box_content{
+    border:1px solid #14699e;
+    background-color:#fff;
+    padding:30px;
+    text-align:left;
+    width:100%;
+    box-shadow:0 2px 2px 0 rgba(0,0,0,.14),0 1px 5px 0 rgba(0,0,0,.12),0 3px 1px -2px rgba(0,0,0,.2);
+    min-height:500px;
+    margin-top:3px
+}
+.development_feature .main_box .box_content h3{
+    text-align:left;
+    padding-left:30px;
+    margin:0 auto;
+    color:#333;
+    font-size:20px;
+    font-weight:600
+}
+.development_feature .main_box .box_content h5{
+    font-size:16px;
+    color:#666;
+    margin:10px 0 30px;
+    text-align:left;
+    padding-left:30px
+}
+.development_feature .main_box .box_content ul.ticket_list{
+    list-style-type:none;
+    padding:0;
+    margin:0 0 25px
+}
+.development_feature .main_box .box_content ul.ticket_list li{
+    font-size:15px;
+    font-weight:500;
+    padding-bottom:0;
+    letter-spacing:0;
+    color:#333;
+    text-align:left;
+    margin-left:55px;
+    line-height:2;
+    cursor:pointer
+}
+.development_feature .main_box .box_content ul.ticket_list li:hover{
+    color:#75b644
+}
+.development_feature .main_box .box_content ul.ticket_list li:before{
+    content:"\f058";
+    font-family:FontAwesome;
+    display:inline-block;
+    margin-left:-1.3em;
+    width:1.3em;
+    color:#6ac259;
+    font-size:17px;
+    vertical-align:revert;
+    text-indent:-2px
+}
+.scroll_para ul{
+    list-style-type:none;
+    padding:0;
+    margin:0
+}
+.scroll_para ul li p{
+    text-align:left;
+    margin-left:25px;
+    line-height:2;
+    cursor:pointer
+}
+.scroll_para ul li p:before{
+    content:"\f192";
+    font-family:FontAwesome;
+    display:inline-block;
+    margin-left:-1.3em;
+    width:1.3em;
+    color:#777;
+    font-size:17px;
+    vertical-align:revert;
+    text-indent:-2px
+}
+.online_development{
+    width:100%;
+    min-height:425px;
+    padding:0;
+    margin:0;
+    position:relative;
+    overflow:hidden;
+    background:url(images/online_bg.html) no-repeat center center;
+    background-size:cover;
+    background-position:center
+}
+.online_development .wrapper .main_head h2{
+    text-align:center;
+    margin:0 auto;
+    color:#fff;
+    padding:50px 0 20px
+}
+.online_development .wrapper .travel_online h5{
+    padding:0 15%;
+    margin:0;
+    text-align:center;
+    font-size:15px;
+    line-height:24px;
+    color:#fff;
+    width:100%
+}
+.online_development .wrapper .travel_online ul.icons{
+    list-style-type:none;
+    width:100%;
+    display:inline-block;
+    padding:0;
+    margin:35px 0;
+    text-align:center;
+    float:none
+}
+.online_development .wrapper .travel_online ul.icons li{
+    list-style-type:none;
+    width:auto;
+    padding:0;
+    margin:10px 1.4%;
+    border:0;
+    outline:0;
+    text-align:center;
+    display:inline-block
+}
+.online_development .wrapper .travel_online ul.icons li img{
+    margin-top:10px;
+    cursor:pointer
+}
+.online_development .wrapper .travel_online ul.icons .sprit-ico{
+    width:65px;
+    height:50px;
+    display:inline-block;
+    margin:0 7px;
+    cursor:pointer;
+    padding:0;
+    border-radius:0;
+    transition-duration:2s;
+    transition-delay:.2s
+}
+.online_development .wrapper .travel_online ul.icons .sprit-ico:hover{
+    cursor:pointer;
+    transition-duration:1s;
+    transition-delay:.1s;
+    -webkit-transform:translateY(-8px);
+    transform:translateY(-8px)
+}
+.online_development .wrapper .travel_online ul.icons .icon-div1{
+    background:url(../images/module-icons.png) 3px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div2{
+    background:url(../images/module-icons.png) -60px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div3{
+    background:url(../images/module-icons.png) -120px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div4{
+    background:url(../images/module-icons.png) -190px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div5{
+    background:url(../images/module-icons.png) -259px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div6{
+    background:url(../images/module-icons.png) -322px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div7{
+    background:url(../images/module-icons.png) -387px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div8{
+    background:url(../images/module-icons.png) -454px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div9{
+    background:url(../images/module-icons.png) -527px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div10{
+    background:url(../images/module-icons.png) -614px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div11{
+    background:url(../images/module-icons.png) -686px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div12{
+    background:url(../images/module-icons.png) -748px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons .icon-div13{
+    background:url(../images/module-icons.png) -825px 4px;
+    background-repeat:no-repeat
+}
+.online_development .wrapper .travel_online ul.icons li img:hover{
+    margin-top:-8px
+}
+.online_development .wrapper .travel_online ul.icons li p{
+    font-size:14px;
+    padding:0;
+    margin-top:55px;
+    margin-bottom:0;
+    color:#fff
+}
+.titleborderOut_blck{
+    width:100%;
+    position:relative;
+    margin:0 0 20px
+}
+.titleborderOut_blck .titleborder{
+    width:80px;
+    margin:0 auto;
+    height:2px;
+    text-align:center;
+    background:rgba(255,255,255,.5);
+    -webkit-transition:all .2s ease-in-out;
+    -moz-transition:all .2s ease-in-out;
+    -o-transition:all .2s ease-in-out;
+    -ms-transition:all .2s ease-in-out;
+    transition:all .2s ease-in-out
+}
+.titleborderOut_blck{
+    width:100%;
+    position:relative;
+    margin:0 0 35px
+}
+.titleborderOut_blck .titleborder{
+    width:80px;
+    margin:0 auto;
+    height:2px;
+    text-align:center;
+    background:rgba(0,0,0,.5);
+    -webkit-transition:all .2s ease-in-out;
+    -moz-transition:all .2s ease-in-out;
+    -o-transition:all .2s ease-in-out;
+    -ms-transition:all .2s ease-in-out;
+    transition:all .2s ease-in-out
+}
+.reservation{
+    padding:40px 0
+}
+.reservation .wrapper h3{
+    color:#333;
+    margin-bottom:20px
+}
+.reservation .wrapper ul.ticket_list{
+    list-style-type:none;
+    padding:0;
+    margin:0 0 25px
+}
+.reservation .wrapper ul.ticket_list li{
+    font-size:15px;
+    font-weight:500;
+    padding-bottom:0;
+    letter-spacing:0;
+    color:#333;
+    text-align:left;
+    margin-left:25px;
+    line-height:2;
+    cursor:pointer
+}
+.reservation .wrapper ul.ticket_list li:hover{
+    color:#75b644
+}
+.reservation .wrapper ul.ticket_list li:before{
+    content:"\f058";
+    font-family:FontAwesome;
+    display:inline-block;
+    margin-left:-1.3em;
+    width:1.3em;
+    color:#6ac259;
+    font-size:17px;
+    vertical-align:revert;
+    text-indent:-2px
+}
+.trusted_development{
+    background-color:#4c7ec0;
+    font-size:1rem;
+    color:#fff;
+    text-align:center;
+    padding:5em 0 7em
+}
+.trusted_development .main_head{
+    letter-spacing:1px;
+    font-size:2em;
+    font-weight:700
+}
+.trusted_development .main_head h2{
+    font-weight:600
+}
+.trusted_development p{
+    margin:1.5294em 0;
+    text-align:center;
+    font-size:16px;
+    color:#fff;
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif
+}
+.trusted_development .btn_start .btn_source{
+    font-size:1.8rem;
+    display:inline-block;
+    vertical-align:top;
+    color:#fff;
+    background-color:#619ce9;
+    border:1px solid #619ce9;
+    border-radius:2.3529em;
+    text-align:center;
+    font-weight:700;
+    letter-spacing:1px;
+    padding:.7647em 3.8823em;
+    -webkit-appearance:none;
+    text-decoration:none;
+    transition:opacity .1s;
+    opacity:1;
+    box-shadow:none;
+    transition-duration:2s
+}
+.trusted_development .btn_start .btn_source:hover{
+    background-color:#fff;
+    border:1px solid #619ce9;
+    color:#619ce9;
+    transition-duration:2s
+}
+.video-new{
+    position:relative;
+    margin-top:60%
+}
+ul.slides{
+    display:block;
+    position:relative;
+    height:450px;
+    margin:0;
+    padding:0;
+    overflow:hidden;
+    list-style:none
+}
+.slides *{
+    user-select:none;
+    -ms-user-select:none;
+    -moz-user-select:none;
+    -khtml-user-select:none;
+    -webkit-user-select:none;
+    -webkit-touch-callout:none
+}
+ul.slides input{
+    display:none
+}
+.carousel-caption{
+    padding-top:0;
+    padding-bottom:0;
+    bottom:0;
+    position:absolute;
+    width:100%;
+    right:10%;
+    text-align:center;
+    transform:translateY(-50%);
+    top:50%;
+    left:0
+}
+.slide-container{
+    display:block
+}
+.slide-image{
+    display:block;
+    position:absolute;
+    width:100%;
+    height:auto;
+    top:0;
+    opacity:0;
+    transition:all .5s ease-in-out
+}
+.slide-image img{
+    width:auto;
+    min-width:100%;
+    height:100%;
+    object-fit:cover
+}
+.carousel-controls{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    z-index:999;
+    font-size:100px;
+    line-height:350px;
+    color:#fff
+}
+.carousel-controls label{
+    display:none;
+    position:absolute;
+    padding:0 20px;
+    opacity:0;
+    transition:opacity .2s;
+    cursor:pointer
+}
+.slide-image:hover+.carousel-controls label{
+    opacity:.5
+}
+.carousel-controls label:hover{
+    opacity:1
+}
+.carousel-controls .prev-slide{
+    width:49%;
+    text-align:left;
+    left:0
+}
+.carousel-controls .next-slide{
+    width:49%;
+    text-align:right;
+    right:0
+}
+.carousel-dots{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:20px;
+    z-index:999;
+    text-align:center
+}
+.carousel-dots .carousel-dot{
+    display:inline-block;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    background-color:#fff;
+    opacity:.5;
+    margin:10px
+}
+input:checked+.slide-container .slide-image{
+    opacity:1;
+    transform:scale(1);
+    transition:opacity .6s ease
+}
+input:checked+.slide-container .carousel-controls label{
+    display:block
+}
+.fade{
+    -webkit-animation-name:fade;
+    -webkit-animation-duration:1.5s;
+    animation-name:fade;
+    animation-duration:1.5s
+}
+@-webkit-keyframes fade{
+    from{
+        opacity:.4
+    }
+    to{
+        opacity:1
+    }
+}
+@keyframes fade{
+    from{
+        opacity:.4
+    }
+    to{
+        opacity:1
+    }
+}
+img-1:checked~.carousel-dots label#img-dot-1,img-2:checked~.carousel-dots label#img-dot-2,img-3:checked~.carousel-dots label#img-dot-3,img-4:checked~.carousel-dots label#img-dot-4,img-5:checked~.carousel-dots label#img-dot-5,img-6:checked~.carousel-dots label#img-dot-6{
+    opacity:1
+}
+input:checked+.slide-container .nav label{
+    display:block
+}
+@media only screen and (max-width:750px) and (min-width:300px){
+    .video-new{
+        position:relative;
+        margin-top:100%
+    }
+    .carousel-caption h2.head{
+        font-size:34px
+    }
+    .carousel-caption p{
+        font-size:18px!important;
+        line-height:22px
+    }
+    .carousel-caption h4.sub-txt{
+        font-size:18px
+    }
+    .main_industry .right_bg img{
+        width:260px
+    }
+    .main_industry .left_bg img{
+        width:300px
+    }
+    .main_industry .right_lef_bg img{
+        width:300px
+    }
+    .main_industry .main_head{
+        padding:20px 0 0
+    }
+}
+@media only screen and (max-width:400px) and (min-width:300px){
+    ul.slides{
+        height:620px
+    }
+    .development_feature .main_box span.head_bg{
+        font-size:13px
+    }
+    .development_feature .main_box .box_content{
+        margin-top:5px
+    }
+}
+@media only screen and (max-width:750px) and (min-width:401px){
+    ul.slides{
+        height:540px
+    }
+}
+@media only screen and (max-width:750px){
+    .portal_content .scroll_para p img{
+        width:100%!important;
+        height:auto!important;
+        object-fit:contain
+    }
+    .development_feature .main_box .box_content h3{
+        padding-left:0;
+        line-height:1.4
+    }
+    .development_feature .main_box .box_content h5{
+        padding-left:0;
+        line-height:1.4
+    }
+    .development_feature .main_box .box_content ul.ticket_list li{
+        margin-left:25px;
+        font-size:16px
+    }
+}
+@media screen and (max-width:767px){
+    .reservation .wrapper ul.ticket_list li,.online_development .wrapper .travel_online h5,.main_industry .main_head p,.development_feature .main_box .box_content h5,.development_feature .main_box .box_content ul.ticket_list li,.trusted_development p{
+        font-size:18px
+    }
+    .online_development .wrapper .travel_online ul.icons li p{
+        font-size:16px
+    }
+    .online_development .wrapper .travel_online ul.icons .sprit-ico{
+        margin:30px 7px
+    }
+    .main_industry .right_bg img{
+        width:100%
+    }
+    .main_industry .left_bg img{
+        width:100%
+    }
+    .main_industry .right_lef_bg img{
+        width:100%
+    }
+}
+.sprites-slide {
+     width: 112px;
+     height: 57px;
+     display: block;
+     margin: auto;
+     cursor: pointer;
+     padding: 0;
+}
+ .dnata{
+     background: url(../images/sprites-companies.png) -730px 0px;
+     background-repeat: no-repeat;
+}
+ .virgin{
+     background: url(../images/sprites-companies.png) -614px 0px;
+     background-repeat: no-repeat;
+}
+ .thomas-cook{
+     background: url(../images/sprites-companies.png) -5px 0px;
+     background-repeat: no-repeat;
+}
+ .sntta{
+     background: url(../images/sprites-companies.png) -117px 0px;
+     background-repeat: no-repeat;
+}
+ .cwt{
+     background: url(../images/sprites-companies.png) -239px 0px;
+     background-repeat: no-repeat;
+}
+ .ovation{
+     background: url(../images/sprites-companies.png) -369px 0px;
+     background-repeat: no-repeat;
+}
+ .direct-travel{
+     background: url(../images/sprites-companies.png) -501px 0px;
+     background-repeat: no-repeat;
+}
+.new_banner h3{
+     font-size: 44px !important;
+}
+
+@media(max-width:768px){
+    .new_banner h3{
+        font-size: 35px !important;
+        line-height: 41px !important;
+    }
+    .online_development .wrapper .travel_online h5 {
+        padding: 0 0%;
+    }
+    .carousel-caption {
+        top: 38%;
+    }
+    .main_industry .main_head h3 {
+        font-size:18px;
+    }
+    .carousel-caption p {
+        font-size: 18px !important;
+        line-height: 26px;
+    }
+    .head_bg{
+        float:left;
+    }
+    .head_bg img{
+        float:left;
+        margin-right: 10px;
+    }
+    .trusted_development {
+        padding: 1em 0 4em;
+    }
+}
+
