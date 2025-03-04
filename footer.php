@@ -55,7 +55,7 @@
                 <a href="terms-use.php">Terms and Conditions</a>
               </li>
               <li>
-                <a href="scopy-right.php">Copy Right</a>
+                <a href="policy.php">Policy</a>
               </li>
             </ul>
           </div>

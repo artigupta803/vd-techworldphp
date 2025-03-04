@@ -10,8 +10,8 @@
  <meta name="description" content=" <?php $description ?>">
 <meta name="keywords" content="<?php $keyword ?>">
 <meta name="author" content="<?php $author?>">
-<link rel="icon" type="image/png" href="images\tittlelogo.png.png">
-<link rel="shortcut icon" type="image/x-icon" href="images\tittlelogo.png.png">
+<link rel="icon" type="image/png" href="assets\images\tittlelogo.png.png">
+<link rel="shortcut icon" type="image/x-icon" href="assets\images\tittlelogo.png.png">
 <link rel="canonical" href="<?php $canonical_tag  ?>" />
  <link rel="alternate" href="" hreflang="en-us" />
 <!-- Web Fonts -->

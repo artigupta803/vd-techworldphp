@@ -12,7 +12,7 @@
     <div class="contact-banner" style="background-image:url('assets/images/contact/contact.jpg');">
       <div class="container">
         <div class="main-heading wow fadeInDown" data-wow-duration="1s">
-          <h5>Contact US</h5>
+          <h2 class="text-center text-white">Contact US</h2>
           <p>
             VDtechworld delivers digital transformation and technology services from ideation to execution, enabling our clients to outperform the competition
           </p>

@@ -10,10 +10,10 @@
     <div class="contact-banner dark" style="background-image:url('public/images/terms_conditions.jpg');">
       <div class="container">
         <div class="main-heading wow fadeInDown" data-wow-duration="1s">
-          <h1>Terms and condition</h1>
-          <p>
+          <h1>Terms and Conditions</h1>
+          <!-- <p>
             Innovative Mobile and Web Travel Products Suit that allows TMC's and Travel Agencies to intract with their Customers throughtout their journey.
-          </p>
+          </p> -->
         </div>
       </div>
     </div>
@@ -24,67 +24,130 @@
             <div class="row">
               <div class="col-md-12 text-justify">
                 <p>
-The "TraveloPro" company is the owner of this site, including all information, images, documents, text and all other elements of the site and all products offered on this site and service provider operating through the site, in accordance with the terms and conditions set forth in the document.
-The content of the pages of this website is for your general information and use only. It is subject to change without notice.
+                According to the terms and conditions outlined in the agreement, the &quot;VD Tech World&quot;
+is the owner of this website, including all of its content, including text, documents,
+photographs, and other components. It also owns all of the products that are sold on
+this website and any service providers that use it. This website&#39;s pages are just for your
+general information and usage. It might change at any time without warning.
                 </p>
                 <p>
-                  By using materials from this site, including the use of any of the services, downloading any materials or simply browsing the site, you agree to the Terms of Use and are obliged to observe them.
+                In case you are using the materials from this site, that entails the use of any services,
+downloading any material, or just browsing the site; you are agreeing to the Terms of
+Use and are obliged to follow them.
                 </p>
                 <p>
-                  Intellectual property products and services on this site are protected under patents, copyrights, trademarks and / or other intellectual property laws, so any unauthorized use of the products and services violate such laws and conditions of use. You agree not to copy, publish, download, transmit, modify, lease or loan, sell, distribute, licensed, sublicense, not redesign the products and services, or create derivative-based products and services except in cases specified in this document, without explicit authorization from "TraveloPro".
+                All the products and services offered by this site are protected under patents,
+copyrights, trademarks, and other required Intellectual Property Laws. So, any
+unauthorized use of products and services will be considered a violation of the law. You
+can not copy, publish, download, transmit, alter, sell, distribute, license, sublicense as
+well as redesign any product or service. You are not allowed to create derivative-based
+products and services except in some cases that are specified in this document. For this
+too you will require permission from VD Tech World.
                 </p>
                 <p>
-                  TraveloPro hereby waives any rights to trademarks, service marks, trade names, logos, copyrights, patents, domain names or other intellectual property of others. All intellectual property of others listed above, is the property of their respective owners. TraveloPro waives rights to what – or intellectual property, other than their own.
+                Any rights to other people&#39;s trademarks, service marks, trade names, logos, copyrights,
+patents, domain names, or other intellectual property are expressly ceded by VD Tech
+World. All of the above-mentioned intellectual property belongs to its respective owners.
+Except for their own intellectual property, VD Tech World forfeits all other rights.
                 </p>
                 <p>
-                  The software, along with accompanying documentation available on the site is protected by copyright "TraveloPro".
+                The &quot;VD Tech World&quot; copyright protects the software and related documentation that
+                are accessible on the website.
                 </p>
                 <p>
-                  Use of presented software is governed by the terms of the license agreement that accompanies the software or part of it. You will not be able to download or order any software that is accompanied by or includes a license agreement, if you do not agree with the terms of the license agreement.
-You agree not to try experiment and not try otherwise open/hack/crack source software on the site, if you do not receive direct authority to any of these acts on the license agreement.
+                Utilization of the given software is governed by the Terms of the License Agreement
+that accompanies the software or part of it. You wouldn&#39;t be eligible to download or
+order any software that is accompanied by or is part of the License Agreement. You
+have to agree with the Terms of License Agreement to use them. By agreeing, you are
+promising not to try experiment and otherwise open/hack/crack the source software of
+the website, if you don&#39;t have any direct authority.
+
                 </p>
                 <p>
-                  This site and all products and services available through this site are provided as is without warranty of any kind, express or implied, including but not limited to, implied warranties of merchantability or fitness for a particular purpose, or the lack of safeguards against abuse.
+                This website and all of the goods and services purchased via it are offered exactly as is,
+with no explicit or implied warranties of any kind, including but not limited to implied
+warranties of merchantability, suitability for a specific purpose, or the absence of abuse
+protections.
                 </p>
                 <h3 class="text-left">Indemnity</h3>
                 <p>
-                  You hereby indemnify us and shall continue to keep us indemnified including any of our officers, directors, employees and agents from and against any claims, causes of action, demands, recoveries, losses, damages, fines, penalties or other costs or expenses of any kind or nature including but not limited to reasonable legal and accounting fees, brought by third parties as a result of:
+                By signing this agreement, you agree to protect us and all of our officers, directors,
+employees, and agents from and against any claims, causes of action, demands,
+recoveries, losses, damages, fines, penalties, or other costs or expenses of any kind or
+
+nature, including but not limited to reasonable legal and accounting fees, made by third
+parties as a result of:
                 </p>
                 <ul type="a">
                   <li>
-                    your breach of these terms of use;
+                  Your use of this website,
                   </li>
                   <li>
-                    your violation of any law or the rights of a third party; or
+                  your violation of any laws, or
                   </li>
                   <li>
-                    your use of this website
+                  your infringement of other parties&#39; rights
                   </li>
                 </ul>
                 <p>
-                  This site may contain technical or other errors, inaccuracies or typographical errors. "TraveloPro" can make changes to products and services at this site, including prices and descriptions of any products listed in this document at any time without prior notice. Products or services on this site may be outdated, and "TraveloPro" has no commitment to update such material.
+                This website may have some technical, typographical, or other errors, or inaccuracies.
+VD Tech World can modify its products and services at this site, including the price and
+details at any time without any prior warning. The information on this site can be
+outdated, as VD Tech World does not promise to keep it regularly updated.
                 </p>
                 <p>
                   Any software that is made available to download from this website ("Software") is our copyrighted work. Your use of the Software is governed by the terms of the end user license agreement, if any, which accompanies or is included with the Software ("License Agreement").
 The use of services or any goods as well as download through the site is at your own risk, at its discretion and with the agreement that you will bear full responsibility for any damage to your computer system, as a result of such activities. TraveloPro is not responsible for any computer virus or other violations of software code, obtained by downloading to your computer from the site or in connection with the use of any services or products offered through the site. None of the information orally or in writing, you received from the TraveloPro, or from the site shall create any warranty not expressly stated in the terms of use.
                 </p>
                 <p>
-                  Under no circumstances TraveloPro shall be liable to you or any third party for any penalties, intentional, accidental, direct or indirect damages of any kind, or any damage from the loss of profits, if "TraveloPro" has not been advised of the possibility of such damages. As well as TraveloPro exempt from liability arising out of or in connection with the use or inability to use this site, its services or products, statements or actions of any third party website or through him, any unauthorized access or alteration of your data or any information sent or received or unsent whether or not any loss of data, files or other materials as well as obtaining any services available through the site, with a delay or interruption of supply.
+                Any software that you can download from this website has our copyright.
                 </p>
                 <p>
-                  This site contains links to websites of third parties. TraveloPro does not control any of these sites and is not responsible for their content.
-Use of this website and any dispute arising out of such use of the website is subject to the laws of England, Scotland and Wales.
-The material in this Site could include technical inaccuracies or typographical errors. TraveloPro may make changes or improvements at any time.
+                The terms of the end user licensing agreement, if any, that comes with the software
+(&quot;License Agreement&quot;), control how you use the software. You acknowledge that you
+will be solely responsible for any damage to your computer system resulting from using
+the site&#39;s services, products, or downloads and that you do so at your own risk and at its
+discretion. VD Tech World disclaims all liability for computer viruses and other software
+code violations that you may get from the website or while using any of the services or
+goods that are available on the website. If it is not explicitly mentioned about a warranty
+on the product then it doesn&#39;t have any, no matter from where you are getting the
+information, either written, oral, or on the website.
                 </p>
+
+                <p>VD Tech World is not liable to you or any third party for any penalties, in any kind or
+form, under any circumstances. VD Tech World disclaims all liability for any damages
+resulting from or related to the use or inability to use this website, its services or
+products, statements or actions of any third-party website or through him, any
+unauthorized access or alteration of your data, or any information sent, received, or
+unsent, whether or not there is a loss of data, files, or other materials, or any delay or
+interruption of supply when using any services made available through the site.</p>
+
+<p>There are connections to other websites on this website. None of these websites are
+within its control, and it has no liability for the information on them. The laws of England,
+Scotland, and Wales govern how this website may be used and any disputes that may
+arise from using it.</p>
                 <h3>Disclaimer</h3>
                 <p>
-                  The materials on this site are provided on an "As Is" basis, without warranties of any kind either expressed or implied. To the fullest extent permissible pursuant to applicable law, TraveloPro disclaims all warranties of merchantability and fitness for a particular purpose.
-TraveloPro does not warrant that the functions contained in this site will be uninterrupted or error free, that defects will be corrected, or that this site or the servers that make it available are free of viruses or other harmful components, but shall endeavour to ensure your fullest satisfaction.
-You acknowledge that this Website is provided only on the basis set out in these terms and conditions. Your uninterrupted access or use of this Website on this basis may be prevented by certain factors outside our reasonable control including, without limitation, the unavailability, inoperability or interruption of the Internet or other telecommunications services or as a result of any maintenance or other service work carried out on this Website. TraveloPro does not accept any responsibility and will not be liable for any loss or damage whatsoever arising out of or in connection with any ability/inability to access or to use the Site.
+                The information on this website is given &quot;As Is&quot; and is not covered by any explicit or
+implied guarantees. VD Tech World disclaims any guarantees of merchantability and
+fitness for a specific purpose to the greatest degree allowed by relevant law. Although
+VD Tech World will make every effort to guarantee your complete satisfaction, it makes
+no guarantees that the features on this website will be error-free or uninterrupted, that
+bugs will be fixed, or that this website or the servers that host it are free of viruses or
+other dangerous elements.
                 </p>
                 <p>
-                  TraveloPro will not be liable to you or to any other person for any direct, indirect, incidental, punitive or consequential loss, damage, cost or expense of any kind whatsoever and howsoever caused from out of your usage of this Site.
+                You recognize that this website is only offered in accordance with the terms and
+conditions stated above. Certain circumstances beyond our reasonable control, such as
+the unavailability, inoperability, or interruption of the Internet or other
+telecommunications services, or as a result of any maintenance or other service work
+done on this Website, may prevent your uninterrupted access or use of this Website on
+this basis. VD Tech World disclaims all liability and accepts no responsibility for any loss
+or damage resulting from or related to any inability to use or access the site.
                 </p>
+
+                <p>VD Tech World wouldn&#39;t be answerable to you or any third person for any kind of
+                damage and is liable for any loss caused by the usage of this site.</p>
               </div>
             </div>
             <div class="clearfix"></div>

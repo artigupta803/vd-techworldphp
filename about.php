@@ -17,9 +17,12 @@
           </div>
           <div class="col-lg-7 col-md-7">
             <div class="main-heading  wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">
-              <h3>About Us</h3>
+              <h2 class="text-white text-center ">About Us</h2>
               <p>
-                VDtechworld provides innovative travel technology solutions that help travel companies earn more from travel bookings. Travel Agents can partner with us by choosing from one of the many unique travel-technology solutions we offer.
+              VD Tech World offers next-generation travel technology solutions that can assist travel
+companies in generating more revenue from travel booking. Travel Agents can also be
+our partners by taking advantage of one of the many innovative travel technologies that
+we provide.
               </p>
             </div>
           </div>
@@ -31,14 +34,70 @@
     </div>
     <div class="about-details">
       <div class="container">
-          <h1 style="text-align:center;">Travel Technology: Solutions for Sustainable Business Growth</h1>
-          <h2>More Choice. Transparency. Personalization</h2>
+          <h1 style="text-align:center;">Travel Technology: Way to achieve business
+          growth</h1>
+          <!-- <h3>Innovation. Personalization. Affordable</h3> -->
         <div class="heading wow fadeIn" data-wow-duration="1s" data-wow-delay="0.0s">
-            <p><b>VDtechworld - Leading the Industry Forward to Shape a Better Future of Travel</b></p>
+            <p><b>Innovation. Personalization. Affordable</b></p>
+            <h1 style="text-align:center;">VD Tech World- Transforming the future of
+            the travel industry</h1>
+
           <p>
-            We offer an API based end to end private label / white label travel portal turnkey Solution that is tailored to suit the complete needs of an online travel agency. Our White Label Solution allows you to build your online travel agency completely under your own Brand without any redirection. Confirmation Voucher will be issued with your Logo on your website itself. This solution allows travel agents to use our fares and technology to create their own travel brand. You can earn commissions and more profits by using our Innovative solutions for Flights, Hotels, Car, Transfers, Sightseeing, Hotel Extranet, Vacation Packages and many more.
+          Our end-to-end private label/white label travel portal turnkey solution is built on APIs
+and is designed to meet all of the requirements of an online travel agency. With the help
+of our White Label Solution, you can establish an online travel agency entirely under
+your own name without any interruptions. On your website, a confirmation voucher will
+be supplied along with your logo. With this service, travel agencies may develop their
+own travel brand using our prices and technologies. With our cutting-edge solutions for
+flights, hotels, cars, transfers, sightseeing, vacation packages, and much more, you can
+increase your earnings and earn commissions.
           </p>
-          <p>As a travel portal development company, we are developing essential technologies that support airlines, hotels, search engines, travel agencies , tour operators and other travel agents operate and enhance travel experience, billions of times a year, around the world. </p><p>We are a travel technology provider that pushes the technology edge to help travel companies optimize results. At the core of our values lies the drive for infinite learning. We know that there is always something more to grow and practice, and that is reflected in our solutions. </p><p>As a Travel technology company, we strongly believe in specialization with aspirations, the solution with an professional quality team allows our clients to win the race. </p><p>We strive to provide customer services with complete support and good experience, even after projects have been initiated. </p><p>We lead customers on their digital transformation journeys, multiply their skills, and help them tap into the power of innovation to thrive on change. </p><p>Our work doesn't stop after the delivery of projects it gets started with full dedication and all-time support in another era towards the delivered project. You’re going to get a simple, competitive, expandable, affordable solution. Heading: Technology Insights that Matter </p><p>While our industry grows, we continue to develop technologies and provide expertise to ensure that our customers are at the forefront. </p><p>With our cloud-based products and travel software solutions, VDtechworld helps travel agencies, tour operators and DMCs improve revenue and productivity through automated technology, API integration and revenue management tools. </p><p>At the forefront of the advancement of travel technology, our solutions operate across the entire distribution chain to help travel brand suppliers, distributors and Meta searches. Heading: Become a Travel Leader </p><p>The success of VDtechworld is reflected in its rapid growth and commercial contracts with major travel industry players. </p><p>VDtechworld uses a method of continuous learning and adaptation to develop cutting-edge technologies for the travel industry. </p><p>Discover why suppliers, metas, distributors and OTAs have placed their faith in VDtechworld to provide them with their most crucial systems.</p>
+          <p>We take pride in developing crucial software that helps airlines, hotels, search engines,
+travel agencies, and agents, and boost your travel experience too. Our travel portal
+development company aims to revolutionize and transform the travel sector for a better
+future. We offer technology that helps travel companies optimize their results. We are
+firm believers in learning and evolving, thus always aiming to achieve perfection by
+making ourselves better.</p>
+
+<p>Even after projects have been started, we still aim to give our customers excellent
+service and full support. We assist clients increase their talents, lead them on their digital transformation journeys, and enable them to harness innovation&#39;s potential to
+prosper in the face of change. Our work begins with complete devotion and unwavering
+support in a different age towards the completed project, and it continues after the
+projects are delivered. You will receive a straightforward, competitive, scalable, and
+reasonably priced solution.</p>
+<p>We keep creating new technology and offering our knowledge to keep our clients ahead
+of the curve as our business expands. With the help of our cloud-based products and
+travel software solutions, VD Tech World strives to help travel agencies, tour operators,
+and DMCs raise their income and automate the process through API integration. As the
+leading travel technology developer, our innovative solution operates across the entire
+distribution chain to assist travel brand suppliers, distributors, and Meta searches.</p>
+
+<p>The success of VD Tech World can be seen from its growth and evolving network with
+other well-known players in the travel industry. We are committed to becoming better
+and achieving perfection in developing advanced technologies. Check out our service to
+know what makes us special in the travel technology development sector.</p>
+
+<!-- <h2>What we do-</h2>
+
+<p>VD Tech World is a supplier of travel inventory and a travel technology firm. We power
+a large number of the world&#39;s top online travel businesses. We create your online travel
+portal from the ground up, and you may launch it in a matter of weeks. Serving online
+travel agencies for many years, VD Tech World is one of the biggest travel technology
+suppliers and wholesalers of travel inventory globally. Our highly skilled staff is
+dedicated to giving each and every one of our clients flawless service. We effectively
+service the travel community from our COE [Center of Excellence] center, dealing only
+with travel brokers.</p> -->
+
+<!-- <h2>What we believe-</h2>
+<p>Through its customer-focused, cutting-edge technological solutions that maximize travel
+agents&#39; demands, VD Tech World offers a competitive edge. By providing cutting-edge,
+well-liked, and user-friendly travel booking systems, travel enables the greatest number
+of travel companies worldwide to have access to and afford technology.</p>
+<h2>Who we are-</h2> -->
+
+<p>As seasoned professionals in the travel sector, we strive to consistently provide the best
+possible service and technological solutions to support our online travel agency clients&#39;
+business success.</p>
         </div>
       </div>
     </div>
@@ -62,7 +121,14 @@
                   <div class="sec1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.0s">
                     <h4>WHAT WE DO</h4>
                     <p>
-                      VDtechworld is a travel technology company and Travel Inventory wholesaler. We power many leading online travel agencies around the globe. We do the design and development of your <a href="travel-portals" target="_blank" style="text-decoration:underline;">Online Travel Portal</a> from scratch and you can go LIVE in weeks. VDtechworld is one of the largest <a href="index" target="_blank" style="text-decoration:underline;">travel technology provider</a> and travels inventory wholesaler–worldwide, serving online travel agencies over many years. Our highly trained team is committed to providing seamless service to all our customers. Dealing exclusively with travel agents, we efficiently serve the travel community from our COE [ Center of Excellence] center.
+                    VD Tech World is a supplier of travel inventory and a travel technology firm. We power
+a large number of the world&#39;s top online travel businesses. We create your online travel
+portal from the ground up, and you may launch it in a matter of weeks. Serving online
+travel agencies for many years, VD Tech World is one of the biggest travel technology
+suppliers and wholesalers of travel inventory globally. Our highly skilled staff is
+dedicated to giving each and every one of our clients flawless service. We effectively
+service the travel community from our COE [Center of Excellence] center, dealing only
+with travel brokers.
                     </p>
                   </div>
                 </div>
@@ -71,9 +137,9 @@
                 <div class="middle-right">
                   <div class="heading" data-wow-duration="1s" data-wow-delay="0.0s">
                     <p>
-                      Travel Technology in The Reach of Your Hand
+                      VdTech world in The Reach of Your Hand
                     </p>
-                    <h3>VDtechworld is the #1 Travel Technology Company Globally </h3>
+                    <h3 class="text-white">VDtechworld is the #1 Travel Technology Company Globally </h3>
                   </div>
                 </div>
               </div>
@@ -86,7 +152,14 @@
                   <div class="sec1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.0s">
                     <h4>WHO WE ARE</h4>
                     <p>
-                      We are veterans in the travel industry, we aim to always deliver the highest level of service and technology solutions to help our online travel agency customers succeed in their Business.
+                    VD Tech World is a supplier of travel inventory and a travel technology firm. We power
+a large number of the world&#39;s top online travel businesses. We create your online travel
+portal from the ground up, and you may launch it in a matter of weeks. Serving online
+travel agencies for many years, VD Tech World is one of the biggest travel technology
+suppliers and wholesalers of travel inventory globally. Our highly skilled staff is
+dedicated to giving each and every one of our clients flawless service. We effectively
+service the travel community from our COE [Center of Excellence] center, dealing only
+with travel brokers.
                     </p>
                   </div>
                 </div>
@@ -96,7 +169,10 @@
                   <div class="sec1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.0s">
                     <h4>WHAT WE BELIEVE</h4>
                     <p>
-                      VDtechworld provides competitive advantage through its customer-focused advanced <a href="travel-technology-solution" target="_blank" style="text-decoration:underline;">technology solutions</a> that optimize travel agent’s needs. Travel makes technology accessible and affordable to the largest number of travel agencies around the globe, by delivering innovative, popular <a href="travel-agency-booking-software" target="_blank" style="text-decoration:underline;">travel booking systems</a> that are easy to use.
+                    Through its customer-focused, cutting-edge technological solutions that maximize travel
+agents&#39; demands, VD Tech World offers a competitive edge. By providing cutting-edge,
+well-liked, and user-friendly travel booking systems, travel enables the greatest number
+of travel companies worldwide to have access to and afford technology.
                     </p>
                   </div>
                 </div>

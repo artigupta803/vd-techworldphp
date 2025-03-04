@@ -37,7 +37,7 @@ switch ($url) {
         $author = 'VDTechWorld';
         $canonical_tag = $website_url . '/contact.php';
         break;
-
+        
     case '/vdtechworld/VD-Techno-World\'s-Travel-Portal.php':
             $title = 'VD  Techno World\'s Travel Portal - VDTechWorld';
             $description = 'Explore the best travel solutions with VDTechWorld\'s Travel Portal.';
@@ -101,21 +101,56 @@ switch ($url) {
                 $canonical_tag = $website_url . '/features.php';
                 break;
 
-                // case '/vdtechworld/sterms-use.php':  // Terms & Conditions Page
-                //     $title = 'Terms of Use - VDTechWorld';
-                //     $description = 'Read the terms and conditions of VDTechWorld before using our services.';
-                //     $keyword = 'terms of use, VDTechWorld policies, service agreement';
-                //     $author = 'VDTechWorld';
-                //     $canonical_tag = $website_url . '/sterms-use.php';
-                //     break;
+                case '/vdtechworld/terms-use.php':  // Terms & Conditions Page
+                    $title = 'Terms of Use - VDTechWorld';
+                    $description = 'Read the terms and conditions of VDTechWorld before using our services.';
+                    $keyword = 'terms of use, VDTechWorld policies, service agreement';
+                    $author = 'VDTechWorld';
+                    $canonical_tag = $website_url . '/terms-use.php';
+                    break;
 
-                    // case '/vdtechworld/scopy-right.php':  // Copyright Page
-                    //     $title = 'Copyright Policy - VDTechWorld';
-                    //     $description = 'Learn about the copyright policies of VDTechWorld and how we protect intellectual property.';
-                    //     $keyword = 'copyright policy, intellectual property rights, VDTechWorld copyright';
-                    //     $author = 'VDTechWorld';
-                    //     $canonical_tag = $website_url . '/scopy-right.php';
-                    //     break;
+                    case '/vdtechworld/policy.php':  // Policy Page
+                        $title = 'Privacy Policy - VDTechWorld';
+                        $description = 'Read the privacy policy of VDTechWorld to understand how we collect, use, and protect your personal data.';
+                        $keyword = 'privacy policy, data protection, user privacy, VDTechWorld policy';
+                        $author = 'VDTechWorld';
+                        $canonical_tag = $website_url . '/policy.php';
+                        break;
+
+
+                        case '/vdtechworld/amadeus-gds.php':  // Amadeus GDS Page
+                            $title = 'Amadeus GDS - VDTechWorld';
+                            $description = 'Explore Amadeus GDS, a global distribution system for the travel industry, offering booking solutions for flights, hotels, and more.';
+                            $keyword = 'Amadeus GDS, travel booking system, flight reservation, VDTechWorld GDS';
+                            $author = 'VDTechWorld';
+                            $canonical_tag = $website_url . '/amadeus-gds.php';
+                            break;
+                        
+                        case '/vdtechworld/galileo-gds.php':  // Galileo GDS Page
+                            $title = 'Galileo GDS - VDTechWorld';
+                            $description = 'Discover Galileo GDS, a leading travel technology platform providing efficient booking solutions for travel agencies and businesses.';
+                            $keyword = 'Galileo GDS, travel technology, airline booking system, VDTechWorld Galileo';
+                            $author = 'VDTechWorld';
+                            $canonical_tag = $website_url . '/galileo-gds.php';
+                            break;
+                        
+                        case '/vdtechworld/sabre-gds.php':  // Sabre GDS Page
+                            $title = 'Sabre GDS - VDTechWorld';
+                            $description = 'Learn about Sabre GDS, a powerful travel distribution system helping businesses connect with airlines, hotels, and car rentals worldwide.';
+                            $keyword = 'Sabre GDS, travel reservation system, global distribution system, VDTechWorld Sabre';
+                            $author = 'VDTechWorld';
+                            $canonical_tag = $website_url . '/sabre-gds.php';
+                            break;
+                        
+                        case '/vdtechworld/pricing.php':  // Pricing Page
+                            $title = 'Pricing Plans - VDTechWorld';
+                            $description = 'Check out our pricing plans and choose the best package for your travel technology needs. Affordable and feature-rich solutions.';
+                            $keyword = 'pricing plans, travel technology pricing, affordable travel solutions, VDTechWorld pricing';
+                            $author = 'VDTechWorld';
+                            $canonical_tag = $website_url . '/pricing.php';
+                            break;
+                        
+                    
         
 
     default:

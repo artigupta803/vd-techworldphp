@@ -1,8 +1,6 @@
 
   <?php include('links.php');?>
-
-    
-    <?php include('bottom-header.php');?>
+  <?php include('bottom-header.php');?>
 
 <!-- carousel section  -->
 <section id="home">
